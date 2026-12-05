@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.klecksbyte.rigempire",
+    "sha256_cert_fingerprints": ["C4:5D:61:95:D7:B7:B5:34:68:16:A6:1D:C4:CE:5F:7A:B3:B4:5F:72:1B:DA:0B:69:41:54:C5:61:29:63:23:95"]
+  }
+}]
